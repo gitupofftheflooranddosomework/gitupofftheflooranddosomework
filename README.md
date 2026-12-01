@@ -26,4 +26,4 @@ Every finding below was reproduced on a local install before it was reported. St
 - **CyberPanel 3.0**: the AI scanner live-progress endpoint answers without any login. Status: reported to the CyberPanel security team.
 - **phpMyAdmin 5.2.3**: SQL injection through the ORDER BY direction and LIMIT handling in table operations. Status: reported to the phpMyAdmin security team.
 - **Exim 4.99.1**: the fix for CVE-2025-67896 is incomplete; the ACL code trusts a stored length field it never checks. Status: reported to the Exim security team.
-- **Graphene WordPress theme 2.9.6**: the settings reset AJAX action checks the user's role but never checks a nonce, so a cross-site request from a logged-in admin's browser deletes all theme settings. Status: filing with Wordfence Intelligence.
+- **Graphene WordPress theme 2.9.6**: the settings reset AJAX action checks the user's role but never checks a nonce, so a cross-site request from a logged-in admin's browser deletes all theme settings. Status: Wordfence closed it as out of scope for their bounty program (it needs an admin account). The full report is going to the theme author directly.
